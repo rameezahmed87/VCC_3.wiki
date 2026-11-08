@@ -37,7 +37,6 @@ This project is licensed under the MIT License. See the [[LICENSE](https://githu
 
 ## Navigation
 
-- [[Home](https://chatgpt.com/c/Home)](Home)
-- [[Installation and Setup](https://chatgpt.com/c/Installation%E2%80%90and%E2%80%90Setup)](Installation%E2%80%90and%E2%80%90Setup)
-- [[Usage and Features](https://chatgpt.com/c/Usage%E2%80%90and%E2%80%90Features)](Usage%E2%80%90and%E2%80%90Features)
-- [[Contributing and Credits](https://chatgpt.com/c/Contributing%E2%80%90and%E2%80%90Credits)](Contributing%E2%80%90and%E2%80%90Credits)
+- [Home](https://github.com/rameezahmed87/VCC_3/wiki)
+- [Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
+- [Usage and Features](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)
