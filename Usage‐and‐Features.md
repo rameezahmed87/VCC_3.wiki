@@ -48,6 +48,6 @@ The project encourages:
 
 ## Navigation
 
-- [[Home](https://chatgpt.com/c/Home)](Home)
-- [[Installation and Setup](https://chatgpt.com/c/Installation-and-Setup)](Installation-and-Setup)
-- [[Contributing and Credits](https://chatgpt.com/c/Contributing-and-Credits)](Contributing-and-Credits)
+- [Home](https://github.com/rameezahmed87/VCC_3/wiki)
+- [Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
+- [Contributing and Credits](https://github.com/rameezahmed87/VCC_3/wiki/Contributing%E2%80%90and%E2%80%90Credits)
