@@ -31,6 +31,8 @@ Players can explore enchanted kingdoms, create customizable characters, complete
 
 Continue to the other pages:
 
-- [[Installation and Setup](https://chatgpt.com/c/Installation-and-Setup)](Installation-and-Setup)
-- [[Usage and Features](https://chatgpt.com/c/Usage-and-Features)](Usage-and-Features)
-- [[Contributing and Credits](https://chatgpt.com/c/Contributing-and-Credits)](Contributing-and-Credits)
+## Navigation
+
+- [Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
+- [Usage and Features](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)
+- [Contributing and Credits](https://github.com/rameezahmed87/VCC_3/wiki/Contributing%E2%80%90and%E2%80%90Credits)
