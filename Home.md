@@ -1,13 +1,17 @@
 # Kingdom Quest Interactive
+Table of Contents
 
+[Project Description](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#project-description)
 
+[Mission](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#mission)
 
-## Table of Contents
+[Key Features](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#key-features)
 
-1. [[Project Description](https://chatgpt.com/c/6af0ced4-f64c-83e9-a533-1907ab672d36#project-description)](#project-description)
-2. [[Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
-3. [[Usage and Features](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)
-4. [[Contributing and Credits](https://github.com/rameezahmed87/VCC_3/wiki/Contributing%E2%80%90and%E2%80%90Credits)](https://github.com/rameezahmed87/VCC_3/wiki/Contributing%E2%80%90and%E2%80%90Credits)
+[Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
+
+[Usage and Features](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)
+
+[Contributing and Credits](https://github.com/rameezahmed87/VCC_3/wiki/Contributing%E2%80%90and%E2%80%90Credits)
 
 ## Project Description
 
