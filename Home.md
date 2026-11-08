@@ -3,10 +3,6 @@ Table of Contents
 
 [Project Description](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#project-description)
 
-[Mission](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#mission)
-
-[Key Features](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#key-features)
-
 [Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
 
 [Usage and Features](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)
