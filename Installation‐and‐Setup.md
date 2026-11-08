@@ -48,6 +48,6 @@ The exact installation and launch commands will depend on the technologies selec
 
 ## Navigation
 
-- [[Home](https://chatgpt.com/c/Home)](Home)
-- [[Usage and Features](https://chatgpt.com/c/Usage-and-Features)](Usage-and-Features)
-- [[Contributing and Credits](https://chatgpt.com/c/Contributing-and-Credits)](Contributing-and-Credits)
+- [Home](https://github.com/rameezahmed87/VCC_3/wiki)
+- [Usage and Features](https://github.com/rameezahmed87/VCC_3/wiki/Usage%E2%80%90and%E2%80%90Features)
+- [Contributing and Credits](https://github.com/rameezahmed87/VCC_3/wiki/Contributing%E2%80%90and%E2%80%90Credits)
