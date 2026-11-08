@@ -1,7 +1,7 @@
 # Kingdom Quest Interactive
 Table of Contents
 
-[Project Description](https://github.com/rameezahmed87/VCC_3/wiki/Home/_edit#project-description)
+[Project Description]
 
 [Installation and Setup](https://github.com/rameezahmed87/VCC_3/wiki/Installation%E2%80%90and%E2%80%90Setup)
 
